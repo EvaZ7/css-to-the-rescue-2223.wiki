@@ -17,9 +17,11 @@ Ik heb zelf al wat ideeën dat zijn de volgende:
 ### Focus
 
 - Animaties
-- Pure CSS afbeeldingen/ elementen
+- Pure CSS-afbeeldingen/ elementen
 
 ## Schetsen
+
+
 
 ## Onderzoek
 
