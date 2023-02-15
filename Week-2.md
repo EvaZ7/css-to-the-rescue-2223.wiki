@@ -16,4 +16,8 @@ Deze codepen bestaat uit "cleane CSS" hiermee bedoel ik dat de code in pure CSS 
 
 ### Boxes (3D)
 
+### Waves
+
+Omdat ik de lontjes van het voorwerk graag golvend wil maken heb ik onderzoek gedaan naar hoe ik dit het beste kan doen. Ik ben tot de conclusie gekomen dat ik hiervoor 2 rondjes kan maken in HTML en deze een border kan geven volgens [CSS-tricks.](https://codepen.io/alvaromontoro/pen/QWQWjrj?editors=1100)
+
 ## 2e Voortgang
