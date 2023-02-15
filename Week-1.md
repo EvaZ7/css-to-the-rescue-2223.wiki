@@ -21,7 +21,7 @@ Ik heb zelf al wat ideeën dat zijn de volgende:
 
 ## Schetsen
 
-
+![schets 1](https://github.com/EvaZ7/css-to-the-rescue-2223/blob/46a29d55cb7d6a7cd1070bfff96b69d33c086c32/wikiimages/Idee1.jpeg)
 
 ## Onderzoek
 
