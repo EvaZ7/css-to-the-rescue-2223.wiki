@@ -4,7 +4,7 @@
 - Doosje laten animeren en exploderen 
 - Vuurwerk pijltjes zelf maken met CSS
 
-## Schetsen
+## Aantekeningen Kilian
 
 ## Onderzoek
 
