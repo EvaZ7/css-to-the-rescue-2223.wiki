@@ -5,6 +5,7 @@
 - Vuurwerk pijltjes zelf maken met CSS
 
 ## Aantekeningen Kilian
+https://github.com/EvaZ7/css-to-the-rescue-2223/blob/bb16fc9a66858668c381d140ab3bf46fffb1af9a/wikiimages/cssgastcollege.jpeg
 
 ## Onderzoek
 
