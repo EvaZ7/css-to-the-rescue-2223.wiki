@@ -12,11 +12,11 @@
 
 ### Driehoeken
 
-Ik ben van plan om een driehoek te maken met een border in plaats van een clip-path. Deze kan ik dan gebruiken voor mijn pijlpunten. Ik heb hierover het volgende gevonden.
+Ik ben van plan om een driehoek te maken met een border in plaats van een clip-path. Deze kan ik dan gebruiken voor mijn pijlpunten. Ik heb hierover het volgende gevonden. [CSS triangle](https://css-tricks.com/snippets/css/css-triangle/)
 
 ### Gradients
 
-Ik ben aan de slag gegaan met herhalende radial gradients. Deze ga ik gebruiken voor mijn vuurwerk-doosjes. Die hebben namelijk allemaal vuurwerk erin zitten en dit kan ik het beste namaken met dit gradient. Ik heb hierover het volgende gevonden. 
+Ik ben aan de slag gegaan met herhalende radial gradients. Deze ga ik gebruiken voor mijn vuurwerk-doosjes. Die hebben namelijk allemaal vuurwerk erin zitten en dit kan ik het beste namaken met dit gradient. Ik heb hiermee al eerder gewerkt met de kickoff dus dit kon ik nu goed toepassen. Ik heb toen namelijk een [halftone pattern](https://css-irl.info/css-halftone-patterns/) gemaakt.
 
 ### SVG path
 
